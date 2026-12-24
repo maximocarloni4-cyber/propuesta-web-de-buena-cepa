@@ -7,6 +7,8 @@
 .aviso{position:fixed;left:50%;bottom:84px;translate:-50% 20px;opacity:0;pointer-events:none;transition:.25s;z-index:90;background:#111;color:#fff;padding:12px 20px;border-radius:6px;font-size:1rem;max-width:88vw}.aviso.on{opacity:1;translate:-50% 0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 body{overflow-x:clip}
+
+mark.tbd{white-space:nowrap}
 :root{--vi:#4A126B;--os:#2A0A3F;--na:#F08A24;--bo:#8E1F33;--ma:#7b4a25}
 body{font:400 1.1rem/1.5 Cabin,sans-serif;color:var(--os);background:#fff}.draft{background:var(--os);color:#e9d9f3}:focus-visible{outline:3px solid var(--na);outline-offset:3px}h1,h2{font:400 clamp(3rem,7.4vw,7rem)/.92 'Caveat Brush',cursive}
 .techo{position:relative;background:var(--vi)}.toldo{position:relative;z-index:5}.toldo nav{display:flex;justify-content:center;align-items:center;gap:clamp(6px,3.4vw,54px);padding:16px 10px}.toldo a:not(.sello){color:#fff;text-decoration:none;font:400 clamp(1.1rem,2.6vw,1.75rem) 'Caveat Brush';padding:12px 4px;white-space:nowrap}.toldo a[aria-current]{color:var(--na)}.sello img{width:clamp(84px,14vw,168px);aspect-ratio:1;border-radius:50%;border:5px solid #fff;margin-bottom:clamp(-60px,-4vw,-20px);rotate:-6deg;transition:.3s;position:relative}.sello:hover img{rotate:6deg}.toldo b{background:var(--na);color:var(--os);border-radius:50%;display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;font-size:.85em}
