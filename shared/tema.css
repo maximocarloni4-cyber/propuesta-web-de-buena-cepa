@@ -1,9 +1,9 @@
 /* De Buena Cepa: colores y letras. Cambiá acá y cambia toda la web */
 :root{
-  --paper:#F6F3F5; --paper2:#E9E2E7; --field:#FFFFFF;
-  --ink:#33231F; --soft:#574742; --muted:#6E5D59;
-  --line:#DACFD5; --edge:#94838A;
-  --accent:#A0283C; --accent2:#7C1D2D; --on:#FFFFFF; --accent-t:#A0283C;
-  --disp:'Yeseva One',Georgia,serif; --sans:'Karla',system-ui,sans-serif;
-  --dw:400; --ds:1; --ds3:1; --ls:-.01em; --r:6px; --rb:999px;
+  --paper:#F8F4FB; --paper2:#EBE0F3; --field:#FFFFFF;
+  --ink:#2A1038; --soft:#4F3A5C; --muted:#6B5778;
+  --line:#DCCDE6; --edge:#8F7C9C;
+  --accent:#4B1173; --accent2:#360B55; --on:#FFFFFF; --accent-t:#4B1173;
+  --disp:'Caveat Brush',Georgia,serif; --sans:'Cabin',system-ui,sans-serif;
+  --dw:400; --ds:1.22; --ds3:1.22; --ls:0; --r:6px; --rb:999px;
 }
