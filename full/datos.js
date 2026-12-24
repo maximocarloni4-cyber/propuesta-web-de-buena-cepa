@@ -6,6 +6,27 @@ window.NEG={
  "tel": "03416000942",
  "pre": "etiqueta-",
  "unico": 0,
+ "mano": {
+  "act": [
+   [
+    "#cw",
+    "#ct"
+   ],
+   [
+    "#pw",
+    "#pp"
+   ],
+   [
+    ".lab [data-sumar]",
+    ".pz"
+   ]
+  ],
+  "ped": [
+   ".estante",
+   "canasto.html",
+   "Ver el canasto"
+  ]
+ },
  "sumado": "va al canasto",
  "items": [
   {
